@@ -1,0 +1,35 @@
+html{
+    scroll-padding-top: 150px;
+
+}
+body{
+    text-align: center;
+    padding: 50px;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: cornflowerblue;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 25px;
+}
+.navbar a{
+    text-decoration: none;
+    background-color: white;
+    padding: 10px 15px;
+    margin: 10px;
+    border-radius: 15px;
+}
+.navbar a:hover{
+    background-color: red;
+    text-decoration: underline;
+    color: cornsilk;
+}
+.socialicons{
+    display: flex;
+    margin:20px;
+    justify-content: center;
+    gap: 15px;
+}
